@@ -1,5 +1,10 @@
 #!/usr/bin/env python3
-"""The late-to-work excuse: print it and save it as the entry."""
+"""The late-to-work excuse: print it and save it as the entry.
+
+One line, at most 160 characters, judged two at a time for the
+hardest landing. The goose keeps the road; the paperwork gag is
+the punchline, so the line stays exactly as written.
+"""
 
 from pathlib import Path
 
